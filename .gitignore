@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+api/node_modules/
+frontend/node_modules/
+
+# Entornos virtuales o secretos
+.env
+.env.production
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Build (si los haces localmente)
+frontend/dist/
+frontend/build/
+
+# Archivos del SO
+.DS_Store
+Thumbs.db
