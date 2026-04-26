@@ -1,5 +1,7 @@
 # Industrial Asset Tracker
 
+# VIDEO DEMOSTRACIÓN: https://youtu.be/stUmnLYz848?si=PbjfqbKwQSx4utwa
+
 Este repositorio contiene el código fuente completo del sistema **Industrial Asset Tracker**, diseñado para la gestión en tiempo real, registro de checklists y seguimiento geolocalizado de activos industriales.
 
 ## Estructura del Proyecto
