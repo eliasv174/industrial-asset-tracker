@@ -1,6 +1,11 @@
 # Industrial Asset Tracker
-#INFORME TECNICO: https://docs.google.com/document/d/1OID_xx7kb-9756u0FqzXQj8mvFc-f5f1/edit?usp=sharing&ouid=113057488008425934906&rtpof=true&sd=true
-# VIDEO DEMOSTRACIÓN: https://youtu.be/stUmnLYz848?si=PbjfqbKwQSx4utwa
+Eddy Elias Villatoro Gómez 
+#7691-23-4765
+--------------------------------
+# INFORME TECNICO: 
+# https://docs.google.com/document/d/1OID_xx7kb-9756u0FqzXQj8mvFc-f5f1/edit?usp=sharing&ouid=113057488008425934906&rtpof=true&sd=true
+# VIDEO DEMOSTRACIÓN:
+# https://youtu.be/stUmnLYz848?si=PbjfqbKwQSx4utwa
 
 Este repositorio contiene el código fuente completo del sistema **Industrial Asset Tracker**, diseñado para la gestión en tiempo real, registro de checklists y seguimiento geolocalizado de activos industriales.
 
